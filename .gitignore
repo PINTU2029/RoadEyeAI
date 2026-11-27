@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Ignore ALL .env and .env.example files everywhere
+.env
+*.env
+.env.*
+**/.env
+**/.env.*
+.env.example
+**/.env.example
+
+# Python AI Engine
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.pt
+*.onnx
+*.tflite
+
+# Build & Coverage
+dist/
+build/
+coverage/
+
+# Runtime state, Uploads & Logs
+runtime/
+server/runtime/
+server/uploads/*
+!server/uploads/.gitkeep
+*.log
+.pm2/
+
+# IDE, OS & Backup folders
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ai-traffic-control-system/
+src_from/
+ecosystem.config.js

@@ -1,0 +1,23 @@
+[project]
+name = "ai-engine"
+version = "0.1.0"
+description = "Traffic analytics computer vision engine"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "opencv-python>=4.10.0.84",
+  "numpy>=2.1.0",
+  "ultralytics>=8.3.0",
+  "requests>=2.32.0",
+  "pytesseract>=0.3.13",
+  "huggingface-hub>=0.30.0",
+  "lap==0.5.13",
+  "scikit-learn>=1.8.0",
+  "joblib>=1.5.3",
+  "pandas>=3.0.2",
+  "stable-baselines3>=2.3.2",
+  "matplotlib>=3.9.0",
+]
+
+[dependency-groups]
+dev = []

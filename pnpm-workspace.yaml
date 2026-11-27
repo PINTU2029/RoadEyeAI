@@ -1,0 +1,8 @@
+packages:
+  - admin
+  - client
+  - server
+allowBuilds:
+  esbuild: false
+  msgpackr-extract: false
+  sharp: true

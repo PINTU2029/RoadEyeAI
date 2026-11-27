@@ -1,0 +1,50 @@
+# REQUIRED GITHUB SECRETS:
+# 1. DO_DROPLET_IP: Your DigitalOcean Droplet's IP address
+# 2. DO_ROOT_PASSWORD: Your DigitalOcean Droplet's root password
+# 3. GH_PAT: Your GitHub Personal Access Token (for private repo access)
+
+name: Deploy AI Engine
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ai-engine/**'
+      - 'ecosystem.config.js'
+      - '.github/workflows/deploy-ai-engine.yml'
+    branches:
+      - master
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to DigitalOcean
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.DO_DROPLET_IP }}
+          username: root
+          password: ${{ secrets.DO_ROOT_PASSWORD }}
+          script: |
+            cd /root/smart-traffic-management-and-accident-prevention-system
+
+            git remote set-url origin https://x-access-token:${{ secrets.GH_PAT }}@github.com/${{ github.repository }}.git
+            git pull origin master
+
+            cd ai-engine
+
+            # Ensure uv is available
+            if ! command -v uv &> /dev/null
+            then
+              curl -Ls https://astral.sh/uv/install.sh | sh
+              export PATH="$HOME/.local/bin:$PATH"
+            fi
+
+            # Sync dependencies (THIS IS THE KEY STEP)
+            uv sync
+
+            cd ..
+
+            pm2 delete ai-engine || true
+            pm2 start ecosystem.config.js --only ai-engine --update-env
+            pm2 save

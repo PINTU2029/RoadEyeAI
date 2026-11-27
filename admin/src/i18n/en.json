@@ -1,0 +1,86 @@
+{
+  "login": {
+    "title": "Access Control System",
+    "email": "Email Address",
+    "password": "Password",
+    "submit": "Enter System",
+    "noAccount": "No access code?",
+    "requestAccess": "Request Access"
+  },
+  "signup": {
+    "title": "Request System Access",
+    "name": "Full Name",
+    "email": "Email Address",
+    "password": "Password",
+    "role": "Select Role",
+    "roles": {
+      "citizen": "Citizen",
+      "authority": "Traffic Authority",
+      "admin": "System Admin"
+    },
+    "submit": "Submit Request",
+    "hasAccount": "Already authorized?",
+    "login": "Login"
+  },
+  "dashboard": {
+    "title": "AI Smart Traffic Intelligence System",
+    "subtitle": "Real-time monitoring, prediction & enforcement",
+    "stats": {
+      "vehicles": "Vehicles Active",
+      "signals": "Signals Online",
+      "traffic": "Traffic Level",
+      "emergencies": "Emergency Status",
+      "vehicleCount": "Vehicle Count",
+      "aiConfidence": "AI Confidence",
+      "activeSource": "Active Source",
+      "uptime": "Uptime"
+    },
+    "hero": {
+      "systemStatus": "System Status: Online",
+      "titlePart1": "SMART",
+      "titlePart2": "TRAFFIC",
+      "titlePart3": "INTELLIGENCE",
+      "description": "AI-driven urban mobility management with real-time computer vision, adaptive signaling, and predictive flow analysis."
+    },
+    "pipeline": {
+      "title": "Input Pipeline",
+      "killSwitch": "Kill Switch",
+      "webcam": {
+        "title": "Use Local Webcam",
+        "subtitle": "Real-time local processing"
+      },
+      "mobile": {
+        "title": "Use Mobile Camera",
+        "subtitle": "Rear camera streaming"
+      },
+      "url": {
+        "title": "Stream URL",
+        "subtitle": "Remote stream or video",
+        "placeholder": "https://video-or-stream-url",
+        "button": "Connect"
+      },
+      "upload": {
+        "title": "Upload Media",
+        "subtitle": "Analyze local files",
+        "button": "Upload"
+      },
+      "status": {
+        "label": "Pipeline Status",
+        "idle": "System Idle"
+      }
+    },
+    "nav": {
+      "logout": "Logout",
+      "admin": "Admin Panel"
+    },
+    "sections": {
+      "live": "Live Monitoring",
+      "smartSignal": "Smart Signal & Multi-Intersection",
+      "emergency": "Emergency & Accident Response",
+      "violations": "Violation Detection (ANPR)",
+      "prediction": "AI Prediction Engine",
+      "weather": "Weather",
+      "citizen": "Citizen Panel"
+    }
+  }
+}
